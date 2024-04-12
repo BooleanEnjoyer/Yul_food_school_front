@@ -1,0 +1,35 @@
+
+////////////////////
+// Abstracts
+////////////////////
+@import "./abstracts/abstracts";
+
+// //bootstrap library scss files
+@import "../../node_modules/bootstrap-scss/bootstrap.scss";
+
+
+
+////////////////////
+// Global
+////////////////////
+@import "./base/base";
+
+// @import "./preloader";
+
+
+////////////////////
+// Components
+////////////////////
+@import "./layout/layout";
+
+
+////////////////////
+// Components
+////////////////////
+@import "./components/components";
+
+
+////////////////////
+// All pages
+////////////////////
+@import "./pages/pages";

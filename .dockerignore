@@ -1,0 +1,8 @@
+build
+docker
+!docker/nginx.conf
+node_modules
+.gitlab-ci.yml
+.gitignore
+*.yml
+*.md

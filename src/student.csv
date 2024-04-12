@@ -1,0 +1,6 @@
+Numer legitymacji,Imie,Nazwisko,Data urodzenia,Imie rodzica,Nazwisko rodzica,Email rodzica,Numer telefonu rodzica
+12345,Jan,Kowalski,2005-04-12,Anna,Kowalska,anna.kowalska@example.com,500-600-700
+23456,Anna,Nowak,2006-05-14,Marek,Nowak,marek.nowak@example.com,501-601-701
+34567,Piotr,Wiśniewski,2004-03-10,Ewa,Wiśniewska,ewa.wisniewska@example.com,502-602-702
+45678,Marta,Zielińska,2007-06-18,Jakub,Zieliński,jakub.zielinski@example.com,503-603-703
+56789,Kacper,Lewandowski,2003-02-08,Dorota,Lewandowska,dorota.lewandowska@example.com,504-604-704
