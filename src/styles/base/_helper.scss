@@ -1,0 +1,52 @@
+.c-pointer {
+    cursor: pointer;
+}
+
+@mixin form-element-style {
+    background-color: #fff; // Assuming a white background
+    border: 1px solid #ccc; // Light gray border
+    border-radius: 4px; // Slightly rounded corners
+    padding: 6px 12px; // Padding inside the select
+    height: 34px; // Matching height to the input
+    font-size: 14px; // Font size similar to the input
+    line-height: 1.42857143; // Line height to center the text vertically
+    color: #555; // Text color
+    box-shadow: inset 0 1px 1px rgba(0,0,0,.075); // Inner shadow to match the input's styling
+    -webkit-appearance: none; // Removing default styling for WebKit browsers
+    appearance: none; // Standard way to remove default browser styling
+    &:focus {
+        border-color: #66afe9; // Focus border color
+        outline: 0; // Remove the default focus outline
+        box-shadow: inset 0 1px 1px rgba(0,0,0,.075), 0 0 8px rgba(102,175,233,.6); // Focus box shadow to match the input
+    }
+}
+
+.select-custom {
+    @include form-element-style;
+    position: relative; // For positioning the arrow icon
+
+    &::after {
+        // Custom arrow icon
+        content: '';
+        position: absolute;
+        top: 50%;
+        right: 10px;
+        transform: translateY(-50%);
+        border-style: solid;
+        border-width: 5px 5px 0 5px;
+        border-color: #333 transparent transparent transparent; // Arrow color
+        pointer-events: none; // Ensuring clicks pass through to the select element
+    }
+
+    .select__control {
+        @include form-element-style;
+        border: 0; // Remove border as it's handled by the wrapper
+        box-shadow: none; // Remove box-shadow as it's handled by the wrapper
+        background-color: transparent; // Transparent background to show the wrapper's styling
+        &:focus {
+            box-shadow: none; // Removing box-shadow on focus
+        }
+    }
+
+    // Add styles for other parts if needed...
+}

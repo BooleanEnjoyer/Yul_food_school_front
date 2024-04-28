@@ -1,0 +1,19 @@
+import ToasterProvider from "@/providers/ToastProvider"
+import OrderConfirmModal from "@/app/modal/OrderConfirmModal";
+import CheckoutModal from "@/app/modal/CheckoutModal";
+import React from "react";
+
+export default function RootLayout({
+                                       children,
+                                   }: {
+    children: React.ReactNode
+}) {
+    return (
+        <div>
+            <ToasterProvider/>
+            <OrderConfirmModal/>
+            <CheckoutModal/>
+            {children}
+        </div>
+    )
+}

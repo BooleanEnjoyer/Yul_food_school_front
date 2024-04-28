@@ -1,0 +1,10 @@
+
+services:
+  frontend:
+    build:
+      context: ../
+      dockerfile: docker/Dockerfile
+    image: foodhub-frontend
+    container_name: foodhub-frontend
+    ports:
+      - "8080:8080"
